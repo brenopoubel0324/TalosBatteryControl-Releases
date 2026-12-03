@@ -3,16 +3,20 @@
 Battery monitoring and charging controls for supported Samsung Galaxy devices.
 Named after Talos, the bronze guardian of Crete.
 
-**[Download Debug 46](https://github.com/brenopoubel0324/TalosBatteryControl-Releases/releases/tag/v6.0.0-beta.13)**
+## Which version to use
 
-This public repository contains official APK downloads, update metadata and
-product documentation. Application source and development history remain private.
+| Channel | Availability |
+| --- | --- |
+| **Stable for everyday use** | The first stable public installer is pending. |
+| **Public test preview for the legacy package** | [Debug 46 (6.0.0-beta.13)](https://github.com/brenopoubel0324/TalosBatteryControl-Releases/releases/tag/v6.0.0-beta.13). Use this preview for the legacy package `com.sammy.sbatterytweaks.screenpd` with a compatible signing certificate. |
+| **Talos with its own package** | `app.talos.batterycontrol` is in private testing. If you already use this package, keep your current installation. |
 
 ## Installation
 
-Install the official APK as an update without uninstalling the previous version.
-Package and signing certificate are preserved. Current downloads are test previews.
-Android asks for installation confirmation; the app does not install silently.
+The two packages install as separate apps on Android.
+See the [installation guide](INSTALL.md) for downloads, update compatibility
+and what to check before a migration. Use [Releases](https://github.com/brenopoubel0324/TalosBatteryControl-Releases/releases)
+for the history of published previews.
 
 ## Compatibility
 
@@ -27,10 +31,10 @@ Samsung capture.
 
 ## Update channels
 
-The debug catalogue is channels/debug.json. The stable catalogue is currently
-empty. VersionCode, variant, package, digest and certificate identify an offer.
-Debug 46 can check for, download and verify updates in Settings → About.
-Debug 39 users can update using the APK linked above.
+This public catalog contains downloads, product documentation and update metadata.
+The [test channel](channels/debug.json) and [stable channel](channels/stable.json)
+are used by the app's updater. Application source and development history remain
+private.
 
 ## Support and notices
 
